@@ -1,0 +1,131 @@
+site_name: AWS ECS & Auto Scaling — Expert Mastery Path
+site_description: An opinionated, hands-on curriculum for mid-level AWS practitioners aiming for expert-level ECS mastery.
+site_url: https://<your-username>.github.io/ecs-mastery/
+repo_url: https://github.com/<your-username>/ecs-mastery
+repo_name: ecs-mastery
+edit_uri: edit/main/
+docs_dir: docs_build
+site_dir: site
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/aws
+
+plugins:
+  - search
+  - git-revision-date-localized:
+      enable_creation_date: true
+      fallback_to_build_date: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Phase 0 — MVP:
+    - Overview: phase-0-mvp/README.md
+    - 01. Core Mental Model: modules/01-core-model/README.md
+    - 01. Lab — nginx manual: modules/01-core-model/lab.md
+    - 02. Fargate vs EC2: modules/02-launch-types/README.md
+    - 03. Networking: modules/03-networking/README.md
+    - 04. IAM for ECS: modules/04-iam/README.md
+    - 05. First Auto Scaling: modules/05-first-autoscaling/README.md
+    - 05. Lab — scaling in action: modules/05-first-autoscaling/lab.md
+    - 05. Terraform assets: modules/05-first-autoscaling/lab-assets/README.md
+  - Phase 1 — Production:
+    - Overview: phase-1-production/README.md
+    - 06. Load Balancers: modules/06-load-balancers/README.md
+    - 07. Capacity Providers: modules/07-capacity-providers/README.md
+    - 08. Scaling Policies Deep: modules/08-scaling-policies/README.md
+    - 09. Deployment Strategies: modules/09-deployments/README.md
+    - 10. Observability: modules/10-observability/README.md
+    - 11. CI/CD: modules/11-cicd/README.md
+  - Phase 2 — Expert:
+    - Overview: phase-2-expert/README.md
+    - 12. Multi-Region & DR: modules/12-multi-region/README.md
+    - 13. Advanced Capacity: modules/13-advanced-capacity/README.md
+    - 14. Service Connect: modules/14-service-connect/README.md
+    - 15. Security: modules/15-security/README.md
+    - 16. Cost Optimization: modules/16-cost/README.md
+    - 17. ECS Anywhere: modules/17-ecs-anywhere/README.md
+    - 18. Governance: modules/18-governance/README.md
+  - Projects:
+    - A. Microservices: projects/A-microservices/README.md
+    - B. Load Testing: projects/B-load-testing/README.md
+    - C. Multi-Region: projects/C-multi-region/README.md
+    - D. Blue/Green: projects/D-blue-green/README.md
+  - Reference:
+    - Cheat Sheet: reference/cheatsheet.md
+    - Pitfalls: reference/pitfalls.md
+    - Troubleshooting: reference/troubleshooting.md
+    - Scaling Patterns: reference/scaling-patterns.md
+    - Readiness Rubric: reference/rubric.md
+  - Contributing: CONTRIBUTING.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/<your-username>/ecs-mastery
+  generator: false
+
+copyright: >
+  Licensed under MIT. —
+  <a href="#__consent">Cookie preferences</a>
